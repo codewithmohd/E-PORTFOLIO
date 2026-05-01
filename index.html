@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohd Sameer — AI/ML Engineer & Developer</title>
+
+  <!-- Google Fonts: Clash Display + Syne + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── CUSTOM CURSOR ── -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+  <div id="cursor-text"></div>
+
+  <!-- ── LOADER ── -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-geo">
+        <div class="lg-triangle"></div>
+        <div class="lg-circle"></div>
+        <div class="lg-square"></div>
+      </div>
+      <div class="loader-name">
+        <span>M</span><span>O</span><span>H</span><span>D</span>
+        <span class="sp"> </span>
+        <span>S</span><span>A</span><span>M</span><span>E</span><span>E</span><span>R</span>
+      </div>
+      <div class="loader-progress">
+        <div class="loader-bar"></div>
+      </div>
+      <div class="loader-pct" id="loader-pct">0%</div>
+    </div>
+  </div>
+
+  <!-- ── NAV ── -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">
+      <span class="logo-bracket">[</span>MS<span class="logo-bracket">]</span>
+    </a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#greeting"  data-num="00">Intro</a></li>
+      <li><a href="#about"     data-num="01">About</a></li>
+      <li><a href="#education" data-num="02">Education</a></li>
+      <li><a href="#skills"    data-num="03">Skills</a></li>
+      <li><a href="#projects"  data-num="04">Projects</a></li>
+      <li><a href="#contact"   class="nav-cta">Let's Talk</a></li>
+    </ul>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ═══════════════════ HERO ═══════════════════ -->
+  <section id="hero">
+    <canvas id="hero-canvas"></canvas>
+
+
+<!-- MY PHOTO  -->
+<div class="hero-image">
+  <img src="ss22.png" alt="My Photo">
+</div>
+
+
+    <!-- 3D Floating Shapes -->
+    <div class="shape-field" id="shape-field">
+      <div class="shape triangle" style="--x:10%;--y:20%;--d:8s;--dl:0s;--s:40px"></div>
+      <div class="shape circle"   style="--x:85%;--y:15%;--d:10s;--dl:.8s;--s:60px"></div>
+      <div class="shape square"   style="--x:75%;--y:70%;--d:7s;--dl:.3s;--s:35px"></div>
+      <div class="shape triangle" style="--x:20%;--y:75%;--d:9s;--dl:1.2s;--s:50px"></div>
+      <div class="shape circle"   style="--x:50%;--y:10%;--d:11s;--dl:.5s;--s:25px"></div>
+      <div class="shape square"   style="--x:5%;--y:55%;--d:8s;--dl:1.8s;--s:28px"></div>
+      <div class="shape triangle" style="--x:92%;--y:45%;--d:12s;--dl:.2s;--s:45px"></div>
+      <div class="shape circle"   style="--x:40%;--y:85%;--d:9s;--dl:2s;--s:18px"></div>
+      <div class="shape square"   style="--x:60%;--y:30%;--d:10s;--dl:.7s;--s:22px"></div>
+      <div class="shape triangle" style="--x:30%;--y:45%;--d:13s;--dl:1.5s;--s:15px"></div>
+      <div class="shape circle"   style="--x:70%;--y:55%;--d:8s;--dl:2.5s;--s:32px"></div>
+      <div class="shape square"   style="--x:15%;--y:38%;--d:11s;--dl:.4s;--s:42px"></div>
+    </div>
+
+    <div class="hero-bg-word w1">VISION</div>
+    <div class="hero-bg-word w2">PRISM</div>
+    <div class="hero-bg-word w3">BUILD</div>
+
+    <div class="hero-content">
+      <div class="hero-tag">
+        <span class="tag-dot"></span>
+        Available for opportunities · Bijnor, India
+      </div>
+
+      <h1 class="hero-name">
+        <span class="line-wrap"><span class="line-inner l1">MOHD</span></span>
+        <span class="line-wrap"><span class="line-inner l2"><em class="name-outline">SAMEER</em></span></span>
+      </h1>
+
+      <!-- PHOTO FRAME with geometric decorations
+      <div class="hero-photo-wrapper">
+        <div class="photo-geo-ring r1"></div>
+        <div class="photo-geo-ring r2"></div>
+        <div class="photo-geo-tri t1"></div>
+        <div class="photo-geo-tri t2"></div>
+        <div class="photo-geo-sq s1"></div>
+        <div class="photo-frame" id="photo-frame">
+          <div class="photo-placeholder" id="photo-placeholder">
+            <input type="file" id="photo-upload" accept="image/*" />
+            <label for="photo-upload" class="photo-label">
+              <div class="upload-icon">+</div>
+              <div class="upload-text">Upload<br>Your Photo</div>
+            </label>
+          </div>
+          <img id="photo-img" src="" alt="Mohd Sameer" style="display:none" />
+        </div>
+      </div>    -->
+
+      <p class="hero-subtitle">
+        <span class="hs-pill">AI/ML Engineer</span>
+        <span class="hs-slash">/</span>
+        <span class="hs-pill">Web Developer</span>
+        <span class="hs-slash">/</span>
+        <span class="hs-pill">Designer</span>
+      </p>
+
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary">
+          <span>View Projects</span>
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
+        <a href="#contact" class="btn-outline">
+          <span>Contact Me</span>
+        </a>
+      </div>
+
+      <div class="hero-scroll">
+        <div class="scroll-track"><div class="scroll-dot"></div></div>
+        <span>Scroll</span>
+      </div>
+    </div>
+
+    <!-- Decorative Red Line -->
+    <div class="hero-line"></div>
+  </section>
+
+  <!-- ═══════════════════ GREETING ═══════════════════ -->
+  <section id="greeting">
+    <div class="sec-bg-word">HELLO</div>
+    <div class="sec-head reveal">
+      <div class="sec-label"><span>00</span> — Welcome</div>
+      <h2 class="sec-title">GOOD DAY, SIR/MAM</h2>
+    </div>
+    <div class="greeting-card reveal">
+      <div class="greeting-geo">
+        <div class="gg-circle"></div><div class="gg-tri"></div><div class="gg-sq"></div>
+      </div>
+      <div class="greeting-inner">
+        <div class="greeting-salute">
+          <span class="salute-wave">🙏</span>
+          <span class="salute-text">Good Morning / Good Afternoon, Sir / Ma'am</span>
+        </div>
+        <div class="greeting-divider"></div>
+        <p class="greeting-intro">
+          Thank you for your valuable time. My name is <strong class="r">Mohd Sameer</strong> —
+          a passionate <strong class="r">AI/ML Engineer &amp; Full-Stack Developer</strong>
+          from India. I am currently in my 2nd year of B.Tech CSE at
+          Graphic Era Hill University, Dehradun.
+        </p>
+        <p class="greeting-intro">
+          I thrive at the intersection of <em>data, design, and development</em> — building intelligent
+          systems and clean interfaces that solve real-world problems. I am excited to present my
+          journey, skills, and aspirations through this portfolio.
+        </p>
+        <div class="greeting-objective">
+          <div class="go-label"><span class="go-dot"></span> Career Objective</div>
+          <p class="go-text">
+            To secure a challenging and growth-oriented role in the field of AI/ML or
+            Full-Stack Development, where I can apply my technical knowledge, contribute to
+            impactful projects, and continuously evolve as a professional in the technology industry.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ ABOUT ═══════════════════ -->
+  <section id="about">
+    <div class="sec-bg-word">ABOUT</div>
+
+    <div class="sec-head reveal">
+      <div class="sec-label"><span>01</span> — About Me</div>
+      <h2 class="sec-title">WHO I AM</h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-left reveal">
+        <!-- Floating geometric decorations around text -->
+        <div class="about-shapes">
+          <div class="as-circle c1"></div>
+          <div class="as-triangle t1"></div>
+          <div class="as-square sq1"></div>
+        </div>
+
+        <p class="about-p big">
+          I'm <strong>Mohd Sameer</strong> — a 20-year-old
+          <span class="r">AI/ML Engineer</span> and Full-Stack Developer from
+          <span class="r">India</span>, currently in 2nd Year B.Tech at
+          Graphic Era Hill University, Dehradun.
+        </p>
+        <p class="about-p">
+          I write clean code, build intelligent systems, and design interfaces that feel
+          both precise and human. My obsession lives at the intersection of
+          <em>data, design, and development</em>.
+        </p>
+        <p class="about-p">
+          Outside engineering: I run a YouTube channel with 1300+ subscribers and have built
+          a professional network of 7000+ LinkedIn connections — proof that building in public works.
+        </p>
+
+        <div class="about-stats">
+          <div class="astat reveal">
+            <span class="astat-n" data-count="1300">0</span><span class="astat-plus">+</span>
+            <p>YT Subscribers</p>
+          </div>
+          <div class="astat reveal">
+            <span class="astat-n" data-count="7000">0</span><span class="astat-plus">+</span>
+            <p>LinkedIn</p>
+          </div>
+          <div class="astat reveal">
+            <span class="astat-n">4</span><span class="astat-plus">+</span>
+            <p>Projects</p>
+          </div>
+          <div class="astat reveal">
+            <span class="astat-n">2</span><span class="astat-plus">nd</span>
+            <p>Year B.Tech</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-right reveal">
+        <div class="about-card-3d" id="about-card-3d">
+          <!-- 3D tilt card -->
+          <div class="ac3d-inner">
+            <div class="ac3d-glow"></div>
+            <div class="ac3d-avatar">
+              <div class="avatar-geo-wrap">
+                <div class="agw-ring"></div>
+                <div class="agw-tri"></div>
+                <div class="av-initials">MS</div>
+              </div>
+            </div>
+            <div class="ac3d-name">MOHD SAMEER</div>
+            <div class="ac3d-role">Developer · Designer · Creator</div>
+            <div class="ac3d-divider"></div>
+            <div class="ac3d-rows">
+              <div class="ac3d-row"><span>Age</span><span>20 Years</span></div>
+              <div class="ac3d-row"><span>Location</span><span>Bijnor, India</span></div>
+              <div class="ac3d-row"><span>University</span><span>GEHU Dehradun</span></div>
+              <div class="ac3d-row"><span>Status</span><span class="green-dot">● Open</span></div>
+            </div>
+            <div class="ac3d-tags">
+              <span>AI/ML</span><span>Full Stack</span><span>Python</span>
+              <span>JavaScript</span><span>UI/UX</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════ EDUCATION ═══════════════════ -->
+  <section id="education">
+    <div class="sec-bg-word right">STUDY</div>
+    <div class="sec-head reveal">
+      <div class="sec-label"><span>02</span> — Education</div>
+      <h2 class="sec-title">ACADEMIC BACKGROUND</h2>
+    </div>
+    <div class="edu-grid">
+
+      <div class="edu-card reveal">
+        <div class="edu-icon">🎓</div>
+        <div class="edu-badge">Graduation</div>
+        <h3 class="edu-degree">B.Tech — Computer Science &amp; Engineering</h3>
+        <div class="edu-school">Graphic Era Hill University, Dehradun</div>
+        <div class="edu-meta">
+          <span class="edu-year">2023 — Present</span>
+          <span class="edu-sep">·</span>
+          <span class="edu-pct r">SGPA: 7.2 </span>
+        </div>
+        <ul class="edu-points">
+          <li>Specialisation in AI/ML &amp; Full-Stack Web Development</li>
+          <li>Currently in 2nd Year of the programme</li>
+          <li>Active in technical clubs and project-based learning</li>
+        </ul>
+      </div>
+
+      <div class="edu-card reveal">
+        <div class="edu-icon">📘</div>
+        <div class="edu-badge">12th Standard</div>
+        <h3 class="edu-degree">Higher Secondary Certificate (Class XII)</h3>
+        <div class="edu-school">RAHEEMIA PUBLIC SCHOOL — CBSE </div>
+        <div class="edu-meta">
+          <span class="edu-year">2024</span>
+          <span class="edu-sep">·</span>
+          <span class="edu-pct r">64%</span>
+        </div>
+        <ul class="edu-points">
+          <li>Stream: Science  </li>
+          <li>Key Subjects:</li>
+          <li>Physics </li>
+          <li>Chemistry</li>
+          <li>Maths</li>
+        
+        </ul>
+      </div>
+
+      <div class="edu-card reveal">
+        <div class="edu-icon">📗</div>
+        <div class="edu-badge">10th Standard</div>
+        <h3 class="edu-degree">Secondary School Certificate (Class X)</h3>
+        <div class="edu-school"> RAHEEMIA PUBLIC SCHOOL — CBSE </div>
+        <div class="edu-meta">
+          <span class="edu-year">2022</span>
+          <span class="edu-sep">·</span>
+          <span class="edu-pct r">PERCENTAGE - 71%</span>
+        </div>
+        <ul class="edu-points">
+          <li>ENGLISH LNG &LIT      - 67</li>
+          <li>HINDI COURSE          - 81</li>
+          <li>MATHEMATICS STANDARD  - 63</li>
+          <li>SCIENCE               - 70</li>
+          <li>SOCIAL SCIENCE        - 68</li>
+          <em>ADDITIONAL SUBJECT</em>
+          <li>COMPUTER APPLICATIONS - 68</li>
+          
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════ SKILLS ═══════════════════ -->
+  <section id="skills">
+    <div class="sec-bg-word right">SKILLS</div>
+
+    <div class="sec-head reveal">
+      <div class="sec-label"><span>02</span> — Skills</div>
+      <h2 class="sec-title">WHAT I BUILD WITH</h2>
+    </div>
+
+    <!-- Orbiting shapes -->
+    <div class="skills-orbit">
+      <div class="orbit o1"><div class="orbit-dot"></div></div>
+      <div class="orbit o2"><div class="orbit-dot"></div></div>
+      <div class="orbit o3"><div class="orbit-dot"></div></div>
+    </div>
+
+    <div class="skills-grid">
+
+      <div class="skill-cat reveal">
+        <div class="sc-icon">⚙️</div>
+        <div class="sc-num">01</div>
+        <h3 class="sc-title">PROGRAMMING</h3>
+        <div class="sc-skills">
+          <div class="sk"><div class="sk-row"><span>Python</span><span class="sk-pct">85%</span></div><div class="sk-track"><div class="sk-fill" style="--p:85%"></div></div></div>
+          <div class="sk"><div class="sk-row"><span>JavaScript</span><span class="sk-pct">80%</span></div><div class="sk-track"><div class="sk-fill" style="--p:80%"></div></div></div>
+          <div class="sk"><div class="sk-row"><span>C++</span><span class="sk-pct">75%</span></div><div class="sk-track"><div class="sk-fill" style="--p:75%"></div></div></div>
+          <div class="sk"><div class="sk-row"><span>C</span><span class="sk-pct">70%</span></div><div class="sk-track"><div class="sk-fill" style="--p:70%"></div></div></div>
+        </div>
+      </div>
+
+      <div class="skill-cat reveal">
+        <div class="sc-icon">🌐</div>
+        <div class="sc-num">02</div>
+        <h3 class="sc-title">WEB DEV</h3>
+        <div class="sc-skills">
+          <div class="sk"><div class="sk-row"><span>HTML/CSS</span><span class="sk-pct">90%</span></div><div class="sk-track"><div class="sk-fill" style="--p:90%"></div></div></div>
+          <div class="sk"><div class="sk-row"><span>JavaScript</span><span class="sk-pct">80%</span></div><div class="sk-track"><div class="sk-fill" style="--p:80%"></div></div></div>
+          <div class="sk"><div class="sk-row"><span>MongoDB</span><span class="sk-pct">65%</span></div><div class="sk-track"><div class="sk-fill" style="--p:65%"></div></div></div>
+          <div class="sk"><div class="sk-row"><span>Responsive</span><span class="sk-pct">88%</span></div><div class="sk-track"><div class="sk-fill" style="--p:88%"></div></div></div>
+        </div>
+      </div>
+
+      <div class="skill-cat reveal">
+        <div class="sc-icon">🎨</div>
+        <div class="sc-num">03</div>
+        <h3 class="sc-title">DESIGN</h3>
+        <div class="sc-skills">
+          <div class="sk"><div class="sk-row"><span>Canva</span><span class="sk-pct">90%</span></div><div class="sk-track"><div class="sk-fill" style="--p:90%"></div></div></div>
+          <div class="sk"><div class="sk-row"><span>CapCut</span><span class="sk-pct">80%</span></div><div class="sk-track"><div class="sk-fill" style="--p:80%"></div></div></div>
+          <div class="sk"><div class="sk-row"><span>UI/UX</span><span class="sk-pct">78%</span></div><div class="sk-track"><div class="sk-fill" style="--p:78%"></div></div></div>
+          <div class="sk"><div class="sk-row"><span>Thumbnails</span><span class="sk-pct">85%</span></div><div class="sk-track"><div class="sk-fill" style="--p:85%"></div></div></div>
+        </div>
+        <div class="tool-chips">
+          <span>Canva</span><span>CapCut</span><span>VS Code</span><span>Git</span>
+        </div>
+      </div>
+
+      <div class="skill-cat reveal">
+        <div class="sc-icon">🤝</div>
+        <div class="sc-num">04</div>
+        <h3 class="sc-title">SOFT SKILLS</h3>
+        <div class="sc-skills">
+          <div class="sk"><div class="sk-row"><span>Communication</span><span class="sk-pct">88%</span></div><div class="sk-track"><div class="sk-fill" style="--p:88%"></div></div></div>
+          <div class="sk"><div class="sk-row"><span>Team Collaboration</span><span class="sk-pct">85%</span></div><div class="sk-track"><div class="sk-fill" style="--p:85%"></div></div></div>
+          <div class="sk"><div class="sk-row"><span>Problem Solving</span><span class="sk-pct">90%</span></div><div class="sk-track"><div class="sk-fill" style="--p:90%"></div></div></div>
+          <div class="sk"><div class="sk-row"><span>Time Management</span><span class="sk-pct">82%</span></div><div class="sk-track"><div class="sk-fill" style="--p:82%"></div></div></div>
+        </div>
+        <div class="tool-chips">
+          <span>Leadership</span><span>Adaptability</span><span>Self-Motivated</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════ WORK EXPERIENCE ═══════════════════ -->
+  <section id="experience">
+    <div class="sec-bg-word right">WORK</div>
+    <div class="sec-head reveal">
+      <div class="sec-label"><span>04</span> — Experience</div>
+      <h2 class="sec-title">WORK EXPERIENCE</h2>
+    </div>
+    <div class="exp-list">
+
+      <div class="exp-item reveal">
+        <div class="exp-left">
+          <div class="exp-dot"></div>
+          <div class="exp-line"></div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-meta">
+            <span class="exp-role r"> THERE IS NO WORK EXPERIENCE </span>
+            <!-- <span class="exp-period">[Start Month, Year] — [End Month, Year]</span>
+          </div>
+          <div class="exp-company">[Company / Organisation Name] &middot; [City, India]</div>
+          <ul class="exp-points">
+            <li>Worked on [describe primary responsibility — e.g., developing REST APIs / building ML pipelines]</li>
+            <li>Collaborated with a cross-functional team to deliver [project/feature] on schedule</li>
+            <li>Achieved [key outcome — e.g., improved model accuracy to 92% / reduced page load by 30%]</li>
+            <li>Technologies used: [Python / JavaScript / Flask / etc.]</li>
+          </ul>
+          <div class="exp-tags">
+            <span>[Tech 1]</span><span>[Tech 2]</span><span>[Tech 3]</span>
+          </div>
+        </div>
+      </div> -->
+
+      <!-- <div class="exp-item reveal">
+        <div class="exp-left">
+          <div class="exp-dot"></div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-meta">
+            <span class="exp-role r">[Second Role / Freelance / Club Leadership — if applicable]</span>
+            <span class="exp-period">[Month, Year] — [Month, Year]</span>
+          </div>
+          <div class="exp-company">[Organisation / Client Name] &middot; [City, India]</div>
+          <ul class="exp-points">
+            <li>[Key responsibility or contribution]</li>
+            <li>[Notable outcome or achievement]</li>
+          </ul>
+          <div class="exp-tags">
+            <span>[Tech 1]</span><span>[Tech 2]</span>
+          </div>
+        </div>
+      </div> -->
+
+    </div>
+    <p class="exp-note reveal">&#42; THERE IS NO WORK EXPERIENCE BUT IAM ALSO MEMBER OF THE CLUBS CODEV AND ALSO MANAGEMENT TEAM AND IAM ALSO A MEMBER OF NSS .</p>
+  </section>
+
+  <section id="projects">
+    <div class="sec-bg-word">BUILDS</div>
+
+    <div class="sec-head reveal">
+      <div class="sec-label"><span>05</span> — Projects</div>
+      <h2 class="sec-title">WHAT I'VE BUILT</h2>
+    </div>
+
+    <div class="projects-grid">
+
+      <div class="proj-card reveal" data-index="01">
+        <div class="proj-card-bg">
+          <canvas class="proj-canvas" data-color="255,42,0"></canvas>
+          <div class="proj-shapes">
+            <div class="ps-circle"></div>
+            <div class="ps-triangle"></div>
+          </div>
+        </div>
+        <div class="proj-num">01</div>
+        <div class="proj-body">
+          <h3 class="proj-title">AI/ML PREDICTION SYSTEM</h3>
+          <p class="proj-desc">Machine learning model for real-time predictions. Built with Python and Scikit-learn with a clean Flask web interface.</p>
+          <div class="proj-stack">
+            <span>Python</span><span>Scikit-learn</span><span>Flask</span><span>HTML/CSS</span>
+          </div>
+          <div class="proj-btns">
+            <a href="#" class="proj-btn red">Live Demo ↗</a>
+            <a href="#" class="proj-btn ghost">GitHub</a>
+          </div>
+        </div>
+        <div class="proj-hover-glow"></div>
+      </div>
+
+      <div class="proj-card reveal" data-index="02">
+        <div class="proj-card-bg">
+          <canvas class="proj-canvas" data-color="0,180,255"></canvas>
+          <div class="proj-shapes">
+            <div class="ps-square"></div>
+            <div class="ps-circle small"></div>
+          </div>
+        </div>
+        <div class="proj-num">02</div>
+        <div class="proj-body">
+          <h3 class="proj-title">OPD MANAGEMENT SYSTEM</h3>
+          <p class="proj-desc">Smart hospital queue system with digital tokens, live wait-time estimates, and priority routing for patients.</p>
+          <div class="proj-stack">
+            <span>JavaScript</span><span>MongoDB</span><span>Node.js</span><span>HTML/CSS</span>
+          </div>
+          <div class="proj-btns">
+            <a href="#" class="proj-btn red">Live Demo ↗</a>
+            <a href="#" class="proj-btn ghost">GitHub</a>
+          </div>
+        </div>
+        <div class="proj-hover-glow"></div>
+      </div>
+
+      <div class="proj-card reveal" data-index="03">
+        <div class="proj-card-bg">
+          <canvas class="proj-canvas" data-color="0,255,140"></canvas>
+          <div class="proj-shapes">
+            <div class="ps-triangle"></div>
+            <div class="ps-square small"></div>
+          </div>
+        </div>
+        <div class="proj-num">03</div>
+        <div class="proj-body">
+          <h3 class="proj-title">PERSONAL PORTFOLIO</h3>
+          <p class="proj-desc">This very portfolio — zero frameworks, pure HTML/CSS/JS. Premium luxury aesthetic with 3D animations and particle systems.</p>
+          <div class="proj-stack">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Canvas</span>
+          </div>
+          <div class="proj-btns">
+            <a href="#" class="proj-btn red">Live Demo ↗</a>
+            <a href="#" class="proj-btn ghost">GitHub</a>
+          </div>
+        </div>
+        <div class="proj-hover-glow"></div>
+      </div>
+
+      <div class="proj-card reveal" data-index="04">
+        <div class="proj-card-bg">
+          <canvas class="proj-canvas" data-color="255,200,0"></canvas>
+          <div class="proj-shapes">
+            <div class="ps-circle"></div>
+            <div class="ps-triangle small"></div>
+          </div>
+        </div>
+        <div class="proj-num">04</div>
+        <div class="proj-body">
+          <h3 class="proj-title">THUMBNAIL DESIGN SHOWCASE</h3>
+          <p class="proj-desc">Curated YouTube thumbnail gallery for a 1300+ sub channel. High-CTR compositions using bold typography and contrast-first hierarchy.</p>
+          <div class="proj-stack">
+            <span>Canva</span><span>CapCut</span><span>Graphic Design</span>
+          </div>
+          <div class="proj-btns">
+            <a href="#" class="proj-btn red">View Gallery ↗</a>
+            <a href="#" class="proj-btn ghost">YouTube</a>
+          </div>
+        </div>
+        <div class="proj-hover-glow"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════ JOURNEY ═══════════════════ -->
+  <section id="journey">
+    <div class="sec-bg-word right">PATH</div>
+
+    <div class="sec-head reveal">
+      <div class="sec-label"><span>04</span> — Journey</div>
+      <h2 class="sec-title">HOW I GOT HERE</h2>
+    </div>
+
+    <div class="timeline">
+      <div class="tl-spine"></div>
+
+      <div class="tl-item reveal">
+        <div class="tl-dot"><span>🎓</span></div>
+        <div class="tl-connector"></div>
+        <div class="tl-card">
+          <div class="tl-year">2023 — Present</div>
+          <h3 class="tl-title">B.TECH CSE @ GEHU DEHRADUN</h3>
+          <p class="tl-desc">Started formal engineering at Graphic Era Hill University. Diving deep into DSA, OS, DBMS while building real-world projects on the side.</p>
+          <div class="tl-shapes"><div class="tls-c"></div><div class="tls-t"></div></div>
+        </div>
+      </div>
+
+      <div class="tl-item right reveal">
+        <div class="tl-dot"><span>🌐</span></div>
+        <div class="tl-connector"></div>
+        <div class="tl-card">
+          <div class="tl-year">2023</div>
+          <h3 class="tl-title">FULL STACK WEB DEVELOPER</h3>
+          <p class="tl-desc">Mastered HTML, CSS, JavaScript and MongoDB. Built responsive web apps from scratch with sharp UI/UX focus and clean architecture.</p>
+          <div class="tl-shapes"><div class="tls-sq"></div></div>
+        </div>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-dot"><span>🤖</span></div>
+        <div class="tl-connector"></div>
+        <div class="tl-card">
+          <div class="tl-year">2024</div>
+          <h3 class="tl-title">AI/ML ENGINEERING PATH</h3>
+          <p class="tl-desc">Pivoted into AI/ML. Python, Scikit-learn, data science fundamentals. Built predictive models and started applying ML to real problems.</p>
+          <div class="tl-shapes"><div class="tls-c"></div><div class="tls-sq small"></div></div>
+        </div>
+      </div>
+
+      <div class="tl-item right reveal">
+        <div class="tl-dot"><span>🎨</span></div>
+        <div class="tl-connector"></div>
+        <div class="tl-card">
+          <div class="tl-year">2022 — Present</div>
+          <h3 class="tl-title">CONTENT CREATOR & DESIGNER</h3>
+          <p class="tl-desc">Launched YouTube → 1300+ subscribers. Built LinkedIn network → 6500+ connections. Designing thumbnails, creating video content consistently.</p>
+          <div class="tl-shapes"><div class="tls-t"></div></div>
+        </div>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-dot star"><span>🚀</span></div>
+        <div class="tl-connector"></div>
+        <div class="tl-card future">
+          <div class="tl-year">2025 → Future</div>
+          <h3 class="tl-title">BUILDING THE VISION</h3>
+          <p class="tl-desc">Working toward production-grade AI/ML Engineering. The goal: build intelligent products at the intersection of smart systems, beautiful interfaces, and real human needs.</p>
+          <div class="tl-shapes"><div class="tls-c"></div><div class="tls-t"></div><div class="tls-sq"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ ACHIEVEMENTS ═══════════════════ -->
+  <section id="achievements">
+    <div class="sec-bg-word right">WINS</div>
+    <div class="sec-head reveal">
+      <div class="sec-label"><span>06</span> — Achievements</div>
+      <h2 class="sec-title">KEY ACHIEVEMENTS</h2>
+    </div>
+    <div class="achieve-grid">
+
+      <div class="achieve-card reveal">
+        <div class="achieve-icon">🏆</div>
+        <h4 class="achieve-title">LinkedIn Network — 7000+ Connections</h4>
+        <p class="achieve-desc">Built a professional network of over 7,000 connections through consistent content creation and engagement in the tech space.</p>
+      </div>
+
+      <div class="achieve-card reveal">
+        <div class="achieve-icon">▶</div>
+        <h4 class="achieve-title">YouTube Channel — 1300+ Subscribers</h4>
+        <p class="achieve-desc">Launched and grew a YouTube channel focused on tech content, achieving 1300+ subscribers through regular, high-quality videos.</p>
+      </div>
+
+      <div class="achieve-card reveal">
+        <div class="achieve-icon">🎓</div>
+        <h4 class="achieve-title">Academic Achievement</h4>
+        <p class="achieve-desc"> 8 Standard : 92.68%</p>
+        <p class="achieve-desc"> 7 Standard : 87.05%</p>
+        <p class="achieve-desc"> 6 Standard : 88.75%</p>
+        <p class="achieve-desc"> 5 Standard : 85%</p>
+      </div>
+
+      <div class="achieve-card reveal">
+        <div class="achieve-icon">💡</div>
+        <h4 class="achieve-title">Technical Achievement / Hackathon / Certification</h4>
+        <p class="achieve-desc">Participated in 24 hrs Hackathon.</p>
+        <p class="achieve-desc">Discuss Throw 2nd position .</p>
+        <p class="achieve-desc">I have 30+ Certificate and participate 30+ Events.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════ CERTIFICATIONS ═══════════════════ -->
+  <section id="certifications">
+    <div class="sec-bg-word">CERTS</div>
+    <div class="sec-head reveal">
+      <div class="sec-label"><span>07</span> — Certifications</div>
+      <h2 class="sec-title">CERTIFICATIONS &amp; COURSES</h2>
+    </div>
+    <div class="cert-list">
+<!-- 
+      <div class="cert-item reveal">
+        <div class="cert-num">01</div>
+        <div class="cert-body">
+          <div class="cert-name">Web Development </div>
+          <div class="cert-provider">by APNA COllEGE</div>
+          <div class="cert-year">Running</div>
+        </div>
+        <div class="cert-badge">Certified</div>
+      </div> -->
+
+      <div class="cert-item reveal">
+        <div class="cert-num">01</div>
+        <div class="cert-body">
+          <div class="cert-name">Course - Full Stack Web Development</div>
+          <div class="cert-provider">by APNA COLLEGE</div>
+          <div class="cert-year">Running</div>
+        </div>
+        <!-- <div class="cert-badge">Certified</div> -->
+      </div>
+
+      <div class="cert-item reveal">
+        <div class="cert-num">02</div>
+        <div class="cert-body">
+          <div class="cert-name">Course - DSA </div>
+          <div class="cert-provider">by APNA COLLLEGE </div>
+          <div class="cert-year">Running</div>
+        </div>
+        <!-- <div class="cert-badge">Certified</div> -->
+      </div>
+
+      <!-- <div class="cert-item reveal">
+        <div class="cert-num">04</div>
+        <div class="cert-body">
+          <div class="cert-name">[Additional Course — e.g., UI/UX Design Fundamentals]</div>
+          <div class="cert-provider">by [Platform / Institute]</div>
+          <div class="cert-year">[Year Completed]</div>
+        </div>
+        <div class="cert-badge">Certified</div>
+      </div>
+
+    </div> -->
+  </section>
+
+  <!-- ═══════════════════ HOBBIES ═══════════════════ -->
+  <section id="hobbies">
+    <div class="sec-bg-word right">FUN</div>
+    <div class="sec-head reveal">
+      <div class="sec-label"><span>08</span> — Hobbies</div>
+      <h2 class="sec-title">INTERESTS &amp; HOBBIES</h2>
+    </div>
+    <div class="hobby-grid">
+      <div class="hobby-item reveal"><div class="hobby-icon">🎬</div><div class="hobby-name">Content Creation</div><div class="hobby-sub">YouTube &amp; Video Editing</div></div>
+      <div class="hobby-item reveal"><div class="hobby-icon">💻</div><div class="hobby-name">Coding &amp; Building</div><div class="hobby-sub">Side projects &amp; open source</div></div>
+      <div class="hobby-item reveal"><div class="hobby-icon">📚</div><div class="hobby-name">Reading &amp; Learning</div><div class="hobby-sub">Tech blogs, research papers</div></div>
+      <div class="hobby-item reveal"><div class="hobby-icon">🎨</div><div class="hobby-name">Graphic Design</div><div class="hobby-sub">Thumbnails, UI mockups</div></div>
+      <div class="hobby-item reveal"><div class="hobby-icon">🤝</div><div class="hobby-name">Networking</div><div class="hobby-sub">LinkedIn, community events</div></div>
+      <div class="hobby-item reveal"><div class="hobby-icon"></div><div class="hobby-name">Editing </div><div class="hobby-sub"> I love movies editing so I try this in my free time  </div></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ FAMILY & PERSONAL ═══════════════════ -->
+  <section id="family">
+    <div class="sec-bg-word">ROOTS</div>
+    <div class="sec-head reveal">
+      <div class="sec-label"><span>09</span> — Personal</div>
+      <h2 class="sec-title">FAMILY &amp; BACKGROUND</h2>
+    </div>
+    <div class="family-grid">
+
+      <div class="family-card reveal">
+        <div class="family-icon">🏡</div>
+        <h4 class="family-label">Hometown</h4>
+        <p class="family-value r">Bijnor, Uttar Pradesh, India</p>
+        <p class="family-desc">A city in western Uttar Pradesh — my roots, my foundation, and the place that shapes my values and work ethic.</p>
+      </div>
+
+      <div class="family-card reveal">
+        <div class="family-icon">👨‍👩‍👦</div>
+        <h4 class="family-label">Family Background</h4>
+        <p class="family-value">Middle-class, supportive family</p>
+        <p class="family-desc">I come from a close-knit family that values education and hard work. Their encouragement has been the foundation of my academic journey.</p>
+      </div>
+
+      <div class="family-card reveal">
+        <div class="family-icon">👔</div>
+        <h4 class="family-label">Father's Occupation</h4>
+        <p class="family-value r">Abdul Qadir</p>
+        <p class="family-desc">Occupation -Business Man .</p>
+      </div>
+
+      <div class="family-card reveal">
+        <div class="family-icon">🌸</div>
+        <h4 class="family-label">Mother's Occupation</h4>
+        <p class="family-value r">Mobina </p>
+        <p class="family-desc">Occupation — Homemaker .</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════ CLOSING ═══════════════════ -->
+  <section id="closing">
+    <div class="sec-bg-word right">THANKS</div>
+    <div class="closing-card reveal">
+      <div class="closing-geo">
+        <div class="cg-circle"></div><div class="cg-tri"></div><div class="cg-sq"></div>
+      </div>
+      <div class="closing-inner">
+        <div class="closing-icon">🙏</div>
+        <h2 class="closing-title">Thank You for Your Valuable Time</h2>
+        <div class="closing-divider"></div>
+        <p class="closing-text">
+          I sincerely appreciate the opportunity to present myself before you. I am confident that
+          my skills, dedication, and passion for technology will allow me to contribute meaningfully
+          to your organisation. I am a quick learner, a team player, and someone who is always
+          eager to take on new challenges.
+        </p>
+        <p class="closing-text">
+          I would be grateful for the opportunity to discuss how I can add value to your team.
+          Please feel free to reach out — I am always available and happy to connect.
+        </p>
+        <div class="closing-wish">
+          <span class="wish-line"></span>
+          <span class="wish-text r">Have a wonderful day ahead!</span>
+          <span class="wish-line"></span>
+        </div>
+        <div class="closing-sig">— Mohd Sameer</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ SOCIAL PROOF ═══════════════════ -->
+  <section id="social-proof">
+    <div class="sec-bg-word">REACH</div>
+
+    <div class="sec-head reveal">
+      <div class="sec-label"><span>10</span> — Social Proof</div>
+      <h2 class="sec-title">BUILDING IN PUBLIC</h2>
+    </div>
+
+    <div class="social-grid">
+      <a href="https://www.youtube.com/@chillcoderrr" target="_blank" class="soc-card reveal">
+        <div class="soc-glow"></div>
+        <div class="soc-shapes">
+          <div class="ss-tri"></div>
+          <div class="ss-circle"></div>
+        </div>
+        <div class="soc-icon">▶</div>
+        <div class="soc-platform">YouTube</div>
+        <div class="soc-num" data-target="1300">0</div>
+        <div class="soc-label">Subscribers</div>
+        <div class="soc-arrow">→</div>
+      </a>
+
+      <a href="https://www.linkedin.com/in/mohdsameeeer/" target="_blank" class="soc-card reveal">
+        <div class="soc-glow blue"></div>
+        <div class="soc-shapes">
+          <div class="ss-sq"></div>
+          <div class="ss-tri"></div>
+        </div>
+        <div class="soc-icon">in</div>
+        <div class="soc-platform">LinkedIn</div>
+        <div class="soc-num" data-target="6500">0</div>
+        <div class="soc-label">Connections</div>
+        <div class="soc-arrow">→</div>
+      </a>
+
+      <a href="https://www.instagram.com/mohd_sameer_500/" target="_blank" class="soc-card reveal">
+        <div class="soc-glow pink"></div>
+        <div class="soc-shapes">
+          <div class="ss-circle"></div>
+          <div class="ss-sq"></div>
+        </div>
+        <div class="soc-icon">◈</div>
+        <div class="soc-platform">Instagram</div>
+        <div class="soc-num">1k+</div>
+        <div class="soc-label">Follow for updates</div>
+        <div class="soc-arrow">→</div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ CONTACT ═══════════════════ -->
+  <section id="contact">
+    <div class="sec-bg-word right">TALK</div>
+
+    <div class="sec-head reveal">
+      <div class="sec-label"><span>06</span> — Contact</div>
+      <h2 class="sec-title">LET'S CONNECT</h2>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-left reveal">
+        <h3 class="contact-big">
+          READY TO<br>
+          <span class="r">BUILD</span><br>
+          SOMETHING<span class="dot">.</span>
+        </h3>
+        <p class="contact-sub">Whether it's a collaboration, internship, or just a conversation about AI/ML — my inbox is always open.</p>
+
+        <div class="contact-links">
+          <a href="https://linkedin.com" target="_blank" class="clink">
+            <div class="clink-icon">💼</div>
+            <div><div class="clink-name">LinkedIn</div><div class="clink-handle">6500+ Connections</div></div>
+            <span class="clink-arr">→</span>
+          </a>
+          <a href="https://youtube.com" target="_blank" class="clink">
+            <div class="clink-icon">▶️</div>
+            <div><div class="clink-name">YouTube</div><div class="clink-handle">1300+ Subscribers</div></div>
+            <span class="clink-arr">→</span>
+          </a>
+          <a href="https://instagram.com" target="_blank" class="clink">
+            <div class="clink-icon">📸</div>
+            <div><div class="clink-name">Instagram</div><div class="clink-handle">@mohdsameer</div></div>
+            <span class="clink-arr">→</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-right reveal">
+        <!-- Floating geo -->
+        <div class="cf-geo">
+          <div class="cfg-tri"></div>
+          <div class="cfg-sq"></div>
+          <div class="cfg-circle"></div>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <div class="cf-group">
+            <label>Your Name</label>
+            <input type="text" placeholder="Enter your name" required />
+          </div>
+          <div class="cf-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="your@email.com" required />
+          </div>
+          <div class="cf-group">
+            <label>Message</label>
+            <textarea placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="cf-submit">
+            <span>Send Message</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-left">
+      <span class="footer-logo">[MS]</span>
+      <span class="footer-copy">© 2025 Mohd Sameer — Built with precision.</span>
+    </div>
+    <div class="footer-shapes">
+      <div class="fs-tri"></div>
+      <div class="fs-circle"></div>
+      <div class="fs-sq"></div>
+    </div>
+    <a href="#hero" class="footer-top">↑ Top</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
