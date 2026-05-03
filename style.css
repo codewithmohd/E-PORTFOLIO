@@ -253,15 +253,15 @@ nav.scrolled {
 .hero-image {
   position: absolute;
   right: 1%;
-  top: 50%;
+  top: 30%;
   transform: translateY(-50%);
   z-index: 2;
 }
 /* imageeeee */
 .hero-image img {
-  width: 820px;
+  width: 720px;
   height: auto;
-  border-radius: 800px;
+  border-radius: 100px;
   object-fit: cover;
 
   /* Stylish effects */
